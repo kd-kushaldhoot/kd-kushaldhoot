@@ -1,11 +1,15 @@
-# Hi, I'm Kushal Dhoot 👋
+<div align="center">
+  
+  # Hi, I'm Kushal Dhoot 👋
 
 ![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&width=600&lines=CSE+%28AI%2FML%29+undergraduate;Building+AI+tools%2C+web+and+games)
 
-**CSE (AI/ML) undergraduate · AI tools · Web · Game development**
+![CSE (AI/ML) undergraduate](https://img.shields.io/static/v1?label=&message=CSE%20%28AI%2FML%29%20undergraduate&color=6C63FF&style=for-the-badge) ![AI tools](https://img.shields.io/static/v1?label=&message=AI%20tools&color=0078D4&style=for-the-badge) ![Web](https://img.shields.io/static/v1?label=&message=Web&color=00897B&style=for-the-badge) ![Game development](https://img.shields.io/static/v1?label=&message=Game%20development&color=E67E22&style=for-the-badge)
 
 ## About me
 I'm a computer science undergraduate building across AI, web and games — from voice-controlled tools to search interfaces and interactive experiences.
+
+[![Portfolio - clickable](https://img.shields.io/badge/Portfolio-clickable-0097B2?style=for-the-badge)](https://kd-kushaldhoot.github.io/potfolio/)
 
 ## Selected projects
 
@@ -42,10 +46,12 @@ I'm a computer science undergraduate building across AI, web and games — from 
 
 ## Connect
 
-[![YouTube](https://img.shields.io/badge/YouTube-KD__DEV-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@KUSHAL_DHOOT)
+[![YouTube](https://img.shields.io/badge/YouTube-KD__DEV-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@KUSHAL_DHOOT) [![LinkedIn](https://img.shields.io/badge/LinkedIn-kushal--dhoot--07dec-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushal-dhoot-07dec) [![GitHub](https://img.shields.io/badge/GitHub-kd--kushaldhoot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kd-kushaldhoot) [![Email](https://img.shields.io/badge/Email-kushaldhoot7dec%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kushaldhoot7dec@gmail.com)
 
 ## Contribution activity
 
 ![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kd-kushaldhoot&theme=github-compact&hide_border=true)
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-th
+
+
+</div>
