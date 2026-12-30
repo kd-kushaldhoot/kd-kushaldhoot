@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="95" height="39" viewBox="0 0 95 39" role="img"><title>Kotlin</title><rect x="1" y="1" width="93" height="36" rx="9" fill="#141c27" stroke="#2a384a"/><svg x="9" y="7" width="24" height="24" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="60" fill="#242938"/>
+<path d="M218 218H38V38H218L128 128L218 218Z" fill="url(#t2-paint0_linear_7_120)"/>
+<defs>
+<linearGradient id="t2-paint0_linear_7_120" x1="218" y1="38" x2="38" y2="218" gradientUnits="userSpaceOnUse">
+<stop offset="0.00343514" stop-color="#E44857"/>
+<stop offset="0.4689" stop-color="#C711E1"/>
+<stop offset="1" stop-color="#7F52FF"/>
+</linearGradient>
+</defs>
+</svg><text x="40" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf3fb" >Kotlin</text></svg>
