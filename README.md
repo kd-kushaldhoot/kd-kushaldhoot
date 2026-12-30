@@ -2,7 +2,7 @@
   
   # Hi, I'm Kushal Dhoot 👋
 
-![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&width=600&lines=CSE+%28AI%2FML%29+undergraduate;Building+AI+tools%2C+web+and+games)
+![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&width=600&lines=CSE+%28AI%2FML%29+undergraduate;Building+AI+tools%2C+web+and+games&center=true)
 
 ![CSE (AI/ML) undergraduate](https://img.shields.io/static/v1?label=&message=CSE%20%28AI%2FML%29%20undergraduate&color=6C63FF&style=for-the-badge) ![AI tools](https://img.shields.io/static/v1?label=&message=AI%20tools&color=0078D4&style=for-the-badge) ![Web](https://img.shields.io/static/v1?label=&message=Web&color=00897B&style=for-the-badge) ![Game development](https://img.shields.io/static/v1?label=&message=Game%20development&color=E67E22&style=for-the-badge)
 
