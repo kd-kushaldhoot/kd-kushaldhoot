@@ -13,7 +13,7 @@ I'm a computer science undergraduate building across AI, web and games — from 
 
 **[Novi Search Engine](https://github.com/kd-kushaldhoot/novi-SEARCH_ENGINE)** — A React interface that brings together results from multiple search engines.
 
-**[Portfolio](https://github.com/kd-kushaldhoot/portfolio)** — A place to explore my projects.
+**[Portfolio](https://github.com/kd-kushaldhoot/potfolio)** — A place to explore my projects.
 
 ## Toolkit
 **Languages:** Python · Java · Kotlin · C# · JavaScript
@@ -21,3 +21,31 @@ I'm a computer science undergraduate building across AI, web and games — from 
 **Web & AI:** React · Node.js · Three.js · TensorFlow · PyTorch
 
 **Games & tools:** Unity · Pygame · Git · Docker
+### Technologies
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+![Python, Java, Kotlin, C sharp, React, Node.js, Three.js, TensorFlow, PyTorch, Unity, Git and Docker](https://skillicons.dev/icons?i=python,java,kotlin,cs,react,nodejs,threejs,tensorflow,pytorch,unity,git,docker&perline=6)
+
+### Skills
+| AI/ML | Unity | Game Dev | AR/VR |
+| --- | --- | --- | --- |
+| Python | Java | Kotlin | C |
+| C# | JavaScript | HTML | CSS |
+| SQL | NumPy | pandas | scikit-learn |
+| PyTorch | TensorFlow | Streamlit | Gemini Live API |
+| Selenium | Desktop automation | React | Vite |
+| Node.js | REST APIs | WebSockets | Firebase |
+| Three.js | Pygame | LibGDX | Git |
+| GitHub | Docker | Linux | Android Studio |
+| PyInstaller | ZXing (Java) | DSA | Gemini API |
+
+## Connect
+
+[![YouTube](https://img.shields.io/badge/YouTube-KD__DEV-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@KUSHAL_DHOOT)
+
+## Contribution activity
+
+![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kd-kushaldhoot&theme=github-compact&hide_border=true)
+
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-th
